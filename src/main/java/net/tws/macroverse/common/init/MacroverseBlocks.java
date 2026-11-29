@@ -14,6 +14,8 @@ import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.tws.macroverse.Main;
+import net.tws.macroverse.common.block.DoubleUmbralGrassBlock;
+import net.tws.macroverse.common.block.MacroverseBlockSetType;
 import net.tws.macroverse.common.block.TallUmbralGrassBlock;
 import net.tws.macroverse.common.block.UmbralGrassBlock;
 
@@ -23,35 +25,39 @@ public class MacroverseBlocks {
 
     //Natural Blocks
     public static final Block SHADESHALE = registerBlock("shadeshale", properties -> new Block(properties
-            .mapColor(MapColor.COLOR_GRAY)
+            .mapColor(MapColor.COLOR_BLACK)
             .strength(1.5F, 6.0F)
             .instrument(NoteBlockInstrument.BASEDRUM)
             .requiresCorrectToolForDrops()));
-    public static final Block COBBLED_SHADESHALE = registerBlock("cobbled_shadeshale", properties -> new Block(properties
-            .mapColor(MapColor.COLOR_GRAY)
-            .instrument(NoteBlockInstrument.BASEDRUM)
-            .requiresCorrectToolForDrops()
-            .strength(2.0F, 6.0F)));
-    public static final Block SHADESHALE_BRICKS = registerBlock("shadeshale_bricks", properties -> new Block(properties
-            .mapColor(MapColor.COLOR_GRAY)
-            .instrument(NoteBlockInstrument.BASEDRUM)
-            .requiresCorrectToolForDrops()
-            .strength(1.5F, 6.0F)));
+
     public static final Block SHADESOIL = registerBlock("shadesoil", properties ->  new Block(properties
             .mapColor(MapColor.TERRACOTTA_CYAN)
             .sound(SoundType.GRAVEL)
             .strength(0.5F)));
+
     public static final Block UMBRAL_GRASS_BLOCK = registerBlock("umbral_grass_block", properties -> new UmbralGrassBlock(properties
             .mapColor(MapColor.LAPIS)
             .sound(SoundType.GRASS)
             .randomTicks()
             .strength(0.6F)));
+
     public static final Block SHORT_UMBRAL_GRASS = registerBlock("short_umbral_grass", properties -> new TallUmbralGrassBlock(properties
             .mapColor(MapColor.LAPIS)
             .sound(SoundType.GRASS)
             .instabreak()
             .pushReaction(PushReaction.POPPED)
             .offsetType(BlockBehaviour.OffsetType.XYZ)
+            .noCollision()
+            .noOcclusion()
+            .replaceable()
+            .ignitedByLava()));
+
+    public static final Block TALL_UMBRAL_GRASS = registerBlock("tall_umbral_grass", properties -> new DoubleUmbralGrassBlock(properties
+            .mapColor(MapColor.LAPIS)
+            .sound(SoundType.GRASS)
+            .instabreak()
+            .pushReaction(PushReaction.POPPED)
+            .offsetType(BlockBehaviour.OffsetType.XZ)
             .noCollision()
             .noOcclusion()
             .replaceable()
@@ -76,30 +82,119 @@ public class MacroverseBlocks {
             .strength(2.0F)
             .sound(SoundType.WOOD)
             .ignitedByLava()));
+
     public static final Block UMBEROAK_WOOD = registerBlock("umberoak_wood", properties -> new RotatedPillarBlock(properties
             .mapColor(MapColor.TERRACOTTA_CYAN)
             .instrument(NoteBlockInstrument.BASS)
             .strength(2.0F)
             .sound(SoundType.WOOD)
             .ignitedByLava()));
+
     public static final Block STRIPPED_UMBEROAK_LOG = registerBlock("stripped_umberoak_log", properties -> new RotatedPillarBlock(properties
             .mapColor(MapColor.COLOR_PURPLE)
             .instrument(NoteBlockInstrument.BASS)
             .strength(2.0F)
             .sound(SoundType.WOOD)
             .ignitedByLava()));
+
     public static final Block STRIPPED_UMBEROAK_WOOD = registerBlock("stripped_umberoak_wood", properties -> new RotatedPillarBlock(properties
             .mapColor(MapColor.COLOR_PURPLE)
             .instrument(NoteBlockInstrument.BASS)
             .strength(2.0F)
             .sound(SoundType.WOOD)
             .ignitedByLava()));
+
     public static final Block UMBEROAK_PLANKS = registerBlock("umberoak_planks", properties -> new Block(properties
             .mapColor(MapColor.COLOR_PURPLE)
             .sound(SoundType.WOOD)
             .instrument(NoteBlockInstrument.BASS)
             .ignitedByLava()
             .strength(2.0F, 3.0F)));
+
+    //Stone Sets
+    public static final Block SHADESHALE_STAIRS = registerBlock("shadeshale_stairs", properties -> new StairBlock(SHADESHALE.defaultBlockState(), properties
+            .mapColor(MapColor.COLOR_BLACK)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+            .requiresCorrectToolForDrops()
+            .strength(2.0F, 6.0F)));
+
+    public static final Block SHADESHALE_SLAB = registerBlock("shadeshale_slab", properties -> new SlabBlock(properties
+            .mapColor(MapColor.COLOR_BLACK)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+            .requiresCorrectToolForDrops()
+            .strength(2.0F, 6.0F)));
+
+    public static final Block SHADESHALE_WALL = registerBlock("shadeshale_wall", properties -> new WallBlock(properties
+            .mapColor(MapColor.COLOR_BLACK)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+            .requiresCorrectToolForDrops()
+            .strength(2.0F, 6.0F)
+    ));
+
+    public static final Block SHADESHALE_PRESSURE_PLATE = registerBlock("shadeshale_pressure_plate", properties -> new PressurePlateBlock(MacroverseBlockSetType.SHADESHALE, properties
+            .mapColor(MapColor.COLOR_BLACK)
+            .forceSolidOn()
+            .instrument(NoteBlockInstrument.BASEDRUM)
+            .noCollision()
+            .strength(0.5F)
+            .pushReaction(PushReaction.POPPED)
+    ));
+
+    public static final Block SHADESHALE_BUTTON = registerBlock("shadeshale_button", properties -> new ButtonBlock(MacroverseBlockSetType.SHADESHALE, 20, properties
+            .noCollision()
+            .strength(0.5F)
+            .pushReaction(PushReaction.POPPED)
+    ));
+
+    public static final Block COBBLED_SHADESHALE = registerBlock("cobbled_shadeshale", properties -> new Block(properties
+            .mapColor(MapColor.COLOR_BLACK)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+            .requiresCorrectToolForDrops()
+            .strength(2.0F, 6.0F)));
+
+    public static final Block COBBLED_SHADESHALE_STAIRS = registerBlock("cobbled_shadeshale_stairs", properties -> new StairBlock(COBBLED_SHADESHALE.defaultBlockState(), properties
+            .mapColor(MapColor.COLOR_BLACK)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+            .requiresCorrectToolForDrops()
+            .strength(2.0F, 6.0F)));
+
+    public static final Block COBBLED_SHADESHALE_SLAB = registerBlock("cobbled_shadeshale_slab", properties -> new SlabBlock(properties
+            .mapColor(MapColor.COLOR_BLACK)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+            .requiresCorrectToolForDrops()
+            .strength(2.0F, 6.0F)));
+
+    public static final Block COBBLED_SHADESHALE_WALL = registerBlock("cobbled_shadeshale_wall", properties -> new WallBlock(properties
+            .mapColor(MapColor.COLOR_BLACK)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+            .requiresCorrectToolForDrops()
+            .strength(2.0F, 6.0F)
+    ));
+
+    public static final Block SHADESHALE_BRICKS = registerBlock("shadeshale_bricks", properties -> new Block(properties
+            .mapColor(MapColor.COLOR_BLACK)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+            .requiresCorrectToolForDrops()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block SHADESHALE_BRICKS_STAIRS = registerBlock("shadeshale_bricks_stairs", properties -> new StairBlock(SHADESHALE_BRICKS.defaultBlockState(), properties
+            .mapColor(MapColor.COLOR_BLACK)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+            .requiresCorrectToolForDrops()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block SHADESHALE_BRICKS_SLAB = registerBlock("shadeshale_bricks_slab", properties -> new SlabBlock(properties
+            .mapColor(MapColor.COLOR_BLACK)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+            .requiresCorrectToolForDrops()
+            .strength(1.5F, 6.0F)));
+
+    public static final Block SHADESHALE_BRICKS_WALL = registerBlock("shadeshale_bricks_wall", properties -> new WallBlock(properties
+            .mapColor(MapColor.COLOR_BLACK)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+            .requiresCorrectToolForDrops()
+            .strength(1.5F, 6.0F)
+    ));
 
     private static Block registerBlockWithoutBlockItem(String name, Function<BlockBehaviour.Properties, Block> function) {
         Block toRegister = function.apply(BlockBehaviour.Properties.of().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Main.MOD_ID, name))));

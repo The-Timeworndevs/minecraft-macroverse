@@ -8,14 +8,9 @@ import static net.tws.macroverse.common.init.MacroverseBlocks.*;
 public class Models {
 
     static final Block[] PILLARS = new Block[]{
-            //UMBEROAK_LOG,
-            //STRIPPED_UMBEROAK_LOG
     };
 
     static final Block[] BASIC_BLOCKS = new Block[]{
-            SHADESHALE,
-            COBBLED_SHADESHALE,
-            SHADESHALE_BRICKS,
             UMBEROAK_LEAVES,
             UMBEROAK_PLANKS
     };

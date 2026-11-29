@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "macroverse:block/tall_umbral_grass_bottom"
+  }
+}

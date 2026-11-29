@@ -1,6 +1,19 @@
 {
   "replace": false,
   "values": [
-    "macroverse:shadeshale"
+    "macroverse:shadeshale",
+    "macroverse:shadeshale_stairs",
+    "macroverse:shadeshale_slab",
+    "macroverse:shadeshale_wall",
+    "macroverse:shadeshale_pressure_plate",
+    "macroverse:shadeshale_button",
+    "macroverse:cobbled_shadeshale",
+    "macroverse:cobbled_shadeshale_stairs",
+    "macroverse:cobbled_shadeshale_slab",
+    "macroverse:cobbled_shadeshale_wall",
+    "macroverse:shadeshale_bricks",
+    "macroverse:shadeshale_bricks_stairs",
+    "macroverse:shadeshale_bricks_slab",
+    "macroverse:shadeshale_bricks_wall"
   ]
 }

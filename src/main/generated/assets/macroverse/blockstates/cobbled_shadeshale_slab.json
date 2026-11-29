@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "macroverse:block/cobbled_shadeshale_slab"
+    },
+    "type=double": {
+      "model": "macroverse:block/cobbled_shadeshale"
+    },
+    "type=top": {
+      "model": "macroverse:block/cobbled_shadeshale_slab_top"
+    }
+  }
+}

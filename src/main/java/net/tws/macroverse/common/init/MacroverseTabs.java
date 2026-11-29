@@ -14,12 +14,29 @@ public class MacroverseTabs {
 
     public static final ResourceKey<CreativeModeTab> SHADDOW_TAB_KEY = ResourceKey.create(BuiltInRegistries.CREATIVE_MODE_TAB.key(), Identifier.fromNamespaceAndPath(Main.MOD_ID, "shaddow"));
     public static final CreativeModeTab SHADDOW_TAB = FabricCreativeModeTab.builder().icon(() -> new ItemStack(MacroverseBlocks.SHADESHALE)).title(Component.translatable("itemGroup.macroverse.shaddow")).displayItems(((parameters, output) -> {
+
         output.accept(MacroverseBlocks.SHADESHALE);
+        output.accept(MacroverseBlocks.SHADESHALE_STAIRS);
+        output.accept(MacroverseBlocks.SHADESHALE_SLAB);
+        output.accept(MacroverseBlocks.SHADESHALE_WALL);
+        output.accept(MacroverseBlocks.SHADESHALE_PRESSURE_PLATE);
+        output.accept(MacroverseBlocks.SHADESHALE_BUTTON);
+
         output.accept(MacroverseBlocks.COBBLED_SHADESHALE);
+        output.accept(MacroverseBlocks.COBBLED_SHADESHALE_STAIRS);
+        output.accept(MacroverseBlocks.COBBLED_SHADESHALE_SLAB);
+        output.accept(MacroverseBlocks.COBBLED_SHADESHALE_WALL);
+
         output.accept(MacroverseBlocks.SHADESHALE_BRICKS);
+        output.accept(MacroverseBlocks.SHADESHALE_BRICKS_STAIRS);
+        output.accept(MacroverseBlocks.SHADESHALE_BRICKS_SLAB);
+        output.accept(MacroverseBlocks.SHADESHALE_BRICKS_WALL);
+
         output.accept(MacroverseBlocks.SHADESOIL);
         output.accept(MacroverseBlocks.UMBRAL_GRASS_BLOCK);
         output.accept(MacroverseBlocks.SHORT_UMBRAL_GRASS);
+        output.accept(MacroverseBlocks.TALL_UMBRAL_GRASS);
+
         output.accept(MacroverseBlocks.UMBEROAK_LOG);
         output.accept(MacroverseBlocks.STRIPPED_UMBEROAK_LOG);
         output.accept(MacroverseBlocks.UMBEROAK_WOOD);

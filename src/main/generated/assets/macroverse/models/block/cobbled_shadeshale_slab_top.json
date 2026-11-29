@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "macroverse:block/cobbled_shadeshale",
+    "side": "macroverse:block/cobbled_shadeshale",
+    "top": "macroverse:block/cobbled_shadeshale"
+  }
+}

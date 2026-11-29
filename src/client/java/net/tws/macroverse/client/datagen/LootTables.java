@@ -8,8 +8,16 @@ public class LootTables {
 
     static final Block[] DROPS_SELF = new Block[] {
 
+            SHADESHALE_STAIRS,
+            SHADESHALE_WALL,
             COBBLED_SHADESHALE,
+            COBBLED_SHADESHALE_STAIRS,
+            COBBLED_SHADESHALE_WALL,
+            SHADESHALE_PRESSURE_PLATE,
+            SHADESHALE_BUTTON,
             SHADESHALE_BRICKS,
+            SHADESHALE_BRICKS_STAIRS,
+            SHADESHALE_BRICKS_WALL,
             SHADESOIL,
             UMBEROAK_LOG,
             UMBEROAK_WOOD,
@@ -20,6 +28,8 @@ public class LootTables {
     };
 
     static final Block[] SLABS = new Block[] {
-
+            SHADESHALE_SLAB,
+            COBBLED_SHADESHALE_SLAB,
+            SHADESHALE_BRICKS_SLAB
     };
 }
