@@ -22,4 +22,6 @@ public class MacroverseBlockSetType {
             SoundEvents.STONE_BUTTON_CLICK_OFF,
             SoundEvents.STONE_BUTTON_CLICK_ON
     );
+
+    public static final BlockSetType UMBEROAK  = new BlockSetType("umberoak");
 }
