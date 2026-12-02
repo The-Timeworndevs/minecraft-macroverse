@@ -27,5 +27,8 @@ public class LootTableProvider extends FabricBlockLootSubProvider {
             dropSelf(block);
         }
 
+        for (Block block : DOORS) {
+            add(block, createDoorTable(block));
+        }
     }
 }

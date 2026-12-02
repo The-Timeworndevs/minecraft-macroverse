@@ -43,6 +43,15 @@ public class MacroverseTabs {
         output.accept(MacroverseBlocks.STRIPPED_UMBEROAK_WOOD);
         output.accept(MacroverseBlocks.UMBEROAK_LEAVES);
         output.accept(MacroverseBlocks.UMBEROAK_PLANKS);
+        output.accept(MacroverseBlocks.UMBEROAK_STAIRS);
+        output.accept(MacroverseBlocks.UMBEROAK_SLAB);
+        output.accept(MacroverseBlocks.UMBEROAK_FENCE);
+        output.accept(MacroverseBlocks.UMBEROAK_FENCE_GATE);
+        output.accept(MacroverseBlocks.UMBEROAK_DOOR);
+        output.accept(MacroverseBlocks.UMBEROAK_TRAPDOOR);
+        output.accept(MacroverseBlocks.UMBEROAK_PRESSURE_PLATE);
+        output.accept(MacroverseBlocks.UMBEROAK_BUTTON);
+
     })).build();
 
     public static void init() {

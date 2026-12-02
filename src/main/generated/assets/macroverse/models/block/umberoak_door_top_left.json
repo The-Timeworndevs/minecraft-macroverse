@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_left",
+  "textures": {
+    "bottom": "macroverse:block/umberoak_door_bottom",
+    "top": "macroverse:block/umberoak_door_top"
+  }
+}

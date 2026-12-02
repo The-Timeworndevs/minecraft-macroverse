@@ -5,14 +5,17 @@
   "block.macroverse.shadeshale_wall": "Shadeshale Wall",
   "block.macroverse.shadeshale_pressure_plate": "Shadeshale Pressure Plate",
   "block.macroverse.shadeshale_button": "Shadeshale Button",
+
   "block.macroverse.cobbled_shadeshale": "Cobbled Shadeshale",
   "block.macroverse.cobbled_shadeshale_stairs": "Cobbled Shadeshale Stairs",
   "block.macroverse.cobbled_shadeshale_slab": "Cobbled Shadeshale Slab",
   "block.macroverse.cobbled_shadeshale_wall": "Cobbled Shadeshale Wall",
+
   "block.macroverse.shadeshale_bricks": "Shadeshale Bricks",
   "block.macroverse.shadeshale_bricks_stairs": "Shadeshale Brick Stairs",
   "block.macroverse.shadeshale_bricks_slab": "Shadeshale Brick Slab",
   "block.macroverse.shadeshale_bricks_wall": "Shadeshale Brick Wall",
+
   "block.macroverse.shadesoil": "Shadesoil",
   "block.macroverse.umbral_grass_block": "Umbral Grass Block",
   "block.macroverse.short_umbral_grass": "Short Umbral Grass",
@@ -24,6 +27,18 @@
   "block.macroverse.stripped_umberoak_wood": "Stripped Umberoak Wood",
   "block.macroverse.umberoak_leaves": "Umberoak Leaves",
   "block.macroverse.umberoak_planks": "Umberoak Planks",
+  "block.macroverse.umberoak_stairs": "Umberoak Stairs",
+  "block.macroverse.umberoak_slab": "Umberoak Slab",
+  "block.macroverse.umberoak_fence": "Umberoak Fence",
+  "block.macroverse.umberoak_fence_gate": "Umberoak Fence Gate",
+  "block.macroverse.umberoak_door": "Umberoak Door",
+  "block.macroverse.umberoak_trapdoor": "Umberoak Trapdoor",
+  "block.macroverse.umberoak_pressure_plate": "Umberoak Pressure Plate",
+  "block.macroverse.umberoak_button": "Umberoak Button",
 
-  "itemGroup.macroverse.shaddow": "Macroverse Dimension: Shaddow"
+  "itemGroup.macroverse.shaddow": "Macroverse Dimension: Shaddow",
+
+  "biome.macroverse.umbral_plains": "Umbral Plains",
+
+  "tag.item.macroverse.umberoak_logs": "Umberoak Logs"
 }

@@ -11,8 +11,7 @@ public class Models {
     };
 
     static final Block[] BASIC_BLOCKS = new Block[]{
-            UMBEROAK_LEAVES,
-            UMBEROAK_PLANKS
+            UMBEROAK_LEAVES
     };
 
     static final Item[] BASIC_ITEMS = new Item[]{

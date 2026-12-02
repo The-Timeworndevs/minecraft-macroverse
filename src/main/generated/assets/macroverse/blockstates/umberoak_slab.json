@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "macroverse:block/umberoak_slab"
+    },
+    "type=double": {
+      "model": "macroverse:block/umberoak_planks"
+    },
+    "type=top": {
+      "model": "macroverse:block/umberoak_slab_top"
+    }
+  }
+}

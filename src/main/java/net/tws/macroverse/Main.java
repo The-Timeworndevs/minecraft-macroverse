@@ -2,8 +2,10 @@ package net.tws.macroverse;
 
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.impl.item.BlockTransformerHelperImpl;
 import net.minecraft.resources.Identifier;
 
+import net.tws.macroverse.common.events.MacroverseEvents;
 import net.tws.macroverse.common.init.MacroverseBlocks;
 import net.tws.macroverse.common.init.MacroverseItems;
 import net.tws.macroverse.common.init.MacroverseTabs;
@@ -22,6 +24,8 @@ public class Main implements ModInitializer {
 		MacroverseBlocks.init();
 
 		MacroverseTabs.init();
+
+		MacroverseEvents.init();
 	}
 
 	public static Identifier id(String path) {

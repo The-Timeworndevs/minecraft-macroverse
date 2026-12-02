@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "macroverse:block/umberoak_planks"
+  }
+}

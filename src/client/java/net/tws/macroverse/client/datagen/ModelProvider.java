@@ -49,6 +49,9 @@ public class ModelProvider extends FabricModelProvider {
         blockModelGenerators.createCrossBlockWithDefaultItem(SHORT_UMBRAL_GRASS, BlockModelGenerators.PlantType.NOT_TINTED);
         blockModelGenerators.woodProvider(UMBEROAK_LOG).logUVLocked(UMBEROAK_LOG).wood(UMBEROAK_WOOD);
         blockModelGenerators.woodProvider(STRIPPED_UMBEROAK_LOG).logUVLocked(STRIPPED_UMBEROAK_LOG).wood(STRIPPED_UMBEROAK_WOOD);
+        blockModelGenerators.family(UMBEROAK_PLANKS).stairs(UMBEROAK_STAIRS).slab(UMBEROAK_SLAB).fence(UMBEROAK_FENCE).fenceGate(UMBEROAK_FENCE_GATE).pressurePlate(UMBEROAK_PRESSURE_PLATE).button(UMBEROAK_BUTTON);
+        blockModelGenerators.createDoor(UMBEROAK_DOOR);
+        blockModelGenerators.createTrapdoor(UMBEROAK_TRAPDOOR);
         blockModelGenerators.createDoublePlantWithDefaultItem(TALL_UMBRAL_GRASS, BlockModelGenerators.PlantType.NOT_TINTED);
 
         blockModelGenerators.family(SHADESHALE).stairs(SHADESHALE_STAIRS).slab(SHADESHALE_SLAB).wall(SHADESHALE_WALL).pressurePlate(SHADESHALE_PRESSURE_PLATE).button(SHADESHALE_BUTTON);

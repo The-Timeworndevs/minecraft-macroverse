@@ -1,6 +1,18 @@
 {
   "replace": false,
   "values": [
-
+    "macroverse:umberoak_log",
+    "macroverse:umberoak_wood",
+    "macroverse:stripped_umberoak_log",
+    "macroverse:stripped_umberoak_wood",
+    "macroverse:umberoak_planks",
+    "macroverse:umberoak_stairs",
+    "macroverse:umberoak_slab",
+    "macroverse:umberoak_fence",
+    "macroverse:umberoak_fence_gate",
+    "macroverse:umberoak_door",
+    "macroverse:umberoak_trapdoor",
+    "macroverse:umberoak_pressure_plate",
+    "macroverse:umberoak_button"
   ]
 }

@@ -23,13 +23,24 @@ public class LootTables {
             UMBEROAK_WOOD,
             STRIPPED_UMBEROAK_LOG,
             STRIPPED_UMBEROAK_WOOD,
-            UMBEROAK_PLANKS
+            UMBEROAK_PLANKS,
+            UMBEROAK_STAIRS,
+            UMBEROAK_FENCE,
+            UMBEROAK_FENCE_GATE,
+            UMBEROAK_TRAPDOOR,
+            UMBEROAK_PRESSURE_PLATE,
+            UMBEROAK_BUTTON
 
     };
 
     static final Block[] SLABS = new Block[] {
             SHADESHALE_SLAB,
             COBBLED_SHADESHALE_SLAB,
-            SHADESHALE_BRICKS_SLAB
+            SHADESHALE_BRICKS_SLAB,
+            UMBEROAK_SLAB
+    };
+
+    static final Block[] DOORS = new Block[] {
+            UMBEROAK_DOOR
     };
 }
