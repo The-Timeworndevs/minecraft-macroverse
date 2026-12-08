@@ -1,4 +1,4 @@
-package net.tws.macroverse.common.block;
+package net.tws.macroverse.common.block.vegetation;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -16,7 +16,6 @@ import net.minecraft.world.level.block.SnowyBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.lighting.LightEngine;
-import net.tws.macroverse.common.init.MacroverseBlocks;
 
 import java.util.Optional;
 

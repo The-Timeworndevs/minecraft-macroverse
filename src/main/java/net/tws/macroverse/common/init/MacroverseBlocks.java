@@ -14,7 +14,7 @@ import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.tws.macroverse.Main;
-import net.tws.macroverse.common.block.*;
+import net.tws.macroverse.common.block.vegetation.*;
 
 import java.util.function.Function;
 
@@ -47,6 +47,30 @@ public class MacroverseBlocks {
             .instabreak()
             .pushReaction(PushReaction.POPPED)
             .offsetType(BlockBehaviour.OffsetType.XYZ)
+            .noCollision()
+            .noOcclusion()
+            .replaceable()
+            .ignitedByLava()
+    ));
+
+    public static final Block SHADOW_POPPY = registerBlock("shadow_poppy", properties -> new ShaddowFlowerBlock(properties
+            .mapColor(MapColor.LAPIS)
+            .sound(SoundType.GRASS)
+            .instabreak()
+            .pushReaction(PushReaction.POPPED)
+            .offsetType(BlockBehaviour.OffsetType.XZ)
+            .noCollision()
+            .noOcclusion()
+            .replaceable()
+            .ignitedByLava()
+    ));
+
+    public static final Block GHASTLYLION = registerBlock("ghastlylion", properties -> new ShaddowFlowerBlock(properties
+            .mapColor(MapColor.LAPIS)
+            .sound(SoundType.GRASS)
+            .instabreak()
+            .pushReaction(PushReaction.POPPED)
+            .offsetType(BlockBehaviour.OffsetType.XZ)
             .noCollision()
             .noOcclusion()
             .replaceable()

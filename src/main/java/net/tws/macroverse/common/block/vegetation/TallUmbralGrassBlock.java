@@ -1,8 +1,7 @@
-package net.tws.macroverse.common.block;
+package net.tws.macroverse.common.block.vegetation;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.tags.BlockTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;

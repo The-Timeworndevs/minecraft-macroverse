@@ -1,4 +1,4 @@
-package net.tws.macroverse.common.block;
+package net.tws.macroverse.common.block.vegetation;
 
 import net.minecraft.world.level.block.state.properties.WoodType;
 

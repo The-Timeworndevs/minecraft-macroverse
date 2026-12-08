@@ -1,4 +1,4 @@
-package net.tws.macroverse.common.block;
+package net.tws.macroverse.common.block.vegetation;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.BlockGetter;

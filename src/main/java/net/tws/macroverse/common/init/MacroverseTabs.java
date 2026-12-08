@@ -36,6 +36,8 @@ public class MacroverseTabs {
         output.accept(MacroverseBlocks.UMBRAL_GRASS_BLOCK);
         output.accept(MacroverseBlocks.SHORT_UMBRAL_GRASS);
         output.accept(MacroverseBlocks.TALL_UMBRAL_GRASS);
+        output.accept(MacroverseBlocks.SHADOW_POPPY);
+        output.accept(MacroverseBlocks.GHASTLYLION);
 
         output.accept(MacroverseBlocks.UMBEROAK_LOG);
         output.accept(MacroverseBlocks.STRIPPED_UMBEROAK_LOG);

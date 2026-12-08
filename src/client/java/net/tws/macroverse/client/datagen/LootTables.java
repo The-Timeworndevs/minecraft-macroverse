@@ -8,6 +8,8 @@ public class LootTables {
 
     static final Block[] DROPS_SELF = new Block[] {
 
+            SHADOW_POPPY,
+            GHASTLYLION,
             SHADESHALE_STAIRS,
             SHADESHALE_WALL,
             COBBLED_SHADESHALE,

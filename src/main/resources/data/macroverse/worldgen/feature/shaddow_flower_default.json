@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": "macroverse:shadow_poppy",
+        "weight": 2
+      },
+      {
+        "data": "macroverse:ghastlylion",
+        "weight": 1
+      }
+    ]
+  }
+}

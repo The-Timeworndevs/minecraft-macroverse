@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "black_dye",
+  "ingredients": [
+    "macroverse:shadow_poppy"
+  ],
+  "result": {
+    "id": "minecraft:black_dye"
+  }
+}
